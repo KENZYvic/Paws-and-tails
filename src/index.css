@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600;700&display=swap");
+@import "tailwindcss";
+
+/* Brand colours and fonts, defined once and used everywhere (bg-brand, text-ink, font-display ...) */
+@theme {
+  --color-brand: #0f766e;
+  --color-brand-dark: #0b5650;
+  --color-sun: #ffb627;
+  --color-sun-soft: #fff0c9;
+  --color-mint: #eef6f3;
+  --color-ink: #16324f;
+  --color-coral: #d93f45;
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--color-mint);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-sun);
+    outline-offset: 2px;
+  }
+}
